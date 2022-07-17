@@ -1,7 +1,7 @@
 # Compile it with `latexmk`
 You can use the package _latexmk_ to build the files.
 * Generate: `latexmk`
-* Clean up: `latexmk`
+* Clean up: `latexmk -c`
 
 Note that you need a Perl interpreter to run latexmk (and makeglossaries). If you have installed TexLive, the interpreter has already been installed.
 # Compile it manually
