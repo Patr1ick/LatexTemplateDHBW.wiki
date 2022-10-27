@@ -13,3 +13,5 @@ You set acronyms in the [acronyms.tex](https://github.com/Patr1ick/LatexTemplate
 Note that you do not have to reference your entries for them to appear in the lists. All acronyms and glossary entries are displayed in the respective lists.
 ## Literature
 You can put your sources in the [ref.bib](https://github.com/Patr1ick/LatexTemplateDHBW/blob/main/resources/references/ref.bib). Unlike the acronyms and glossary, you need to link to the sources in order for them to appear in the bibliography.
+
+For managing the sources for your work, I recommend [JabRef](https://github.com/JabRef/jabref).
