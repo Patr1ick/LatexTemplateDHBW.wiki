@@ -1,4 +1,11 @@
-Before the template can be used, some dependencies must be installed.
+# Download
+Clone the repository
+```bash
+git clone https://github.com/Patr1ick/LatexTemplateDHBW.git
+```
+or download the zip:    
+https://github.com/Patr1ick/LatexTemplateDHBW/archive/refs/heads/main.zip
+
 # Requirements
 * A working Latex installation, like [TexLive](https://www.tug.org/texlive/)
 (I would recommend to use WSL under Windows to install texlive)
