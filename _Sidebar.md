@@ -1,4 +1,4 @@
-* [Prerequisites](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Prequisites)   
+* [Prerequisites](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Prerequisites)   
    * [Requirements](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Prequisites#requirements)
    * [Other useful tools](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Prequisites#other-useful-tools)   
 * [Customization](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Customization-of-the-template)  
