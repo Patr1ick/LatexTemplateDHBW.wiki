@@ -1,3 +1,4 @@
+* [Home](https://github.com/Patr1ick/LatexTemplateDHBW/wiki)
 * [Setup](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Setup)   
     * [Download](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Setup#download)
     * [Requirements](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Setup#requirements)
