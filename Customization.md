@@ -19,7 +19,7 @@ The following setting options are available in the [config.tex](https://github.c
 
 # Cover
 To change the image on the title page, the image must first be stored in the folder `resources/images/logo/`. Accordingly, the path to the image must be adjusted in the [cover.tex](https://github.com/Patr1ick/LatexTemplateDHBW/blob/main/pages/util/cover.tex#L5).
-## Glossary and Acronyms
+# Glossary and Acronyms
 * Acronyms can be inserted in the [acronyms.tex](https://github.com/Patr1ick/LatexTemplateDHBW/blob/main/pages/util/acronyms.tex).    
 * Glossary entries can be inserted in the [glossary.tex](https://github.com/Patr1ick/LatexTemplateDHBW/blob/main/pages/util/glossary.tex).   
 
