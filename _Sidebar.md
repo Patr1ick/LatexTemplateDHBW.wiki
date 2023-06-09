@@ -1,3 +1,5 @@
-[Prequisites](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Prequisites)   
-[Customization of the template](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Customization-of-the-template)  
-[Generate a pdf](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Generate-a-pdf)
+* [Prerequisites](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Prequisites)   
+   * [Requirements](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Prequisites#requirements)
+   * [Other useful tools](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Prequisites#other-useful-tools)   
+* [Customization](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Customization-of-the-template)  
+* [Build](https://github.com/Patr1ick/LatexTemplateDHBW/wiki/Generate-a-pdf)
