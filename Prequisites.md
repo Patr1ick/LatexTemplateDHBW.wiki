@@ -1,3 +1,4 @@
+Before the template can be used, some dependencies must be installed.
 # Requirements
 * A working Latex installation, like [TexLive](https://www.tug.org/texlive/)
 (I would recommend to use WSL under Windows to install texlive)
