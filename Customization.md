@@ -24,7 +24,7 @@ To change the image on the title page, the image must first be stored in the fol
 * Glossary entries can be inserted in the [glossary.tex](https://github.com/Patr1ick/LatexTemplateDHBW/blob/main/pages/util/glossary.tex).   
 
 These files already contain examples.
-> **Note**   
-> The entries do not have to be referenced for them to be included in the lists. All stored acronyms and glossary entries are always stored.
+> **Note**    
+> The entries do not have to be referenced for them to be included in the lists. All stored acronyms and glossary entries are always shown.
 # Literature
 The sources can be deposited in the [ref.bib](https://github.com/Patr1ick/LatexTemplateDHBW/blob/main/resources/references/ref.bib). Unlike acronyms and glossaries, sources must be cited in order to be included in the bibliography. The default citation style is IEEE.
